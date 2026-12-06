@@ -1,0 +1,6 @@
+# Downloaded by scripts/fetch_deps.sh
+scripts/deps/
+
+# Python caches
+__pycache__/
+*.pyc
